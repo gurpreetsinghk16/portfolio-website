@@ -480,3 +480,19 @@ footer p {
     background-color: #A020F0;
     
 }
+
+.resume-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #8b5cf6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  background: #7c3aed;
+  transform: translateY(-2px);
+}
